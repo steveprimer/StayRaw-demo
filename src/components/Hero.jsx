@@ -40,7 +40,7 @@ export default function Hero() {
         transition={{ duration: 1 }}
       >
         <h1 className="text-6xl md:text-7xl font-bold uppercase tracking-wide">
-          Stay Raw
+          Evoque Wear
         </h1>
         <p className="mt-6 text-xl md:text-2xl text-gray-300 tracking-widest">
           Site Coming Soon
